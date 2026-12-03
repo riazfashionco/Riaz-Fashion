@@ -225,6 +225,108 @@
   ],
   "products": [
     {
+      "id": "pwpqpvo",
+      "code": "RF-407",
+      "name": "Stylish Design Winter Hoodie",
+      "cat": "c-boys",
+      "sub": "seixigi",
+      "events": [
+        "ew12pax"
+      ],
+      "price": 650,
+      "old": 1250,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "desc": "প্রোডাক্ট ডিটেইলসঃ\n🧵 ফেব্রিক্স: প্রিমিয়াম ফিলিপস কটন\n⚖️ GSM: ৩২০+ GSM (হেভিওয়েট)\n🎨 ডিজাইন: প্রিমিয়াম DTF প্রিন্ট\n👕 ফিটিং: রেগুলার ফিট\n🧥 নেক টাইপ: হুডেড নেক\n✋ স্লিভ: ফুল স্লিভ\n❄️ কমফোর্ট: সফট, উষ্ণ ও ব্রিদেবল\n✨ কোয়ালিটি: প্রিমিয়াম ফিনিশিং ও মজবুত স্টিচিং\n🌡️ উপযোগী: শীতকাল ও ঠান্ডা আবহাওয়া\n📏 সাইজ: M, L, XL,",
+      "soldOut": false,
+      "visible": true,
+      "featured": false,
+      "badge": "New ",
+      "video": "",
+      "variants": [
+        {
+          "id": "v34pgqn",
+          "name": "কালো",
+          "hex": "#0c0c0c",
+          "imgs": [
+            "images/e7c0qfmx795vwk.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pm2oedk",
+      "code": "RF-406",
+      "name": "Stylish Design Winter Hoodie",
+      "cat": "c-boys",
+      "sub": "seixigi",
+      "events": [
+        "ew12pax"
+      ],
+      "price": 650,
+      "old": 1250,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "desc": "প্রোডাক্ট ডিটেইলসঃ\n🧵 ফেব্রিক্স: প্রিমিয়াম ফিলিপস কটন\n⚖️ GSM: ৩২০+ GSM (হেভিওয়েট)\n🎨 ডিজাইন: প্রিমিয়াম DTF প্রিন্ট\n👕 ফিটিং: রেগুলার ফিট\n🧥 নেক টাইপ: হুডেড নেক\n✋ স্লিভ: ফুল স্লিভ\n❄️ কমফোর্ট: সফট, উষ্ণ ও ব্রিদেবল\n✨ কোয়ালিটি: প্রিমিয়াম ফিনিশিং ও মজবুত স্টিচিং\n🌡️ উপযোগী: শীতকাল ও ঠান্ডা আবহাওয়া\n📏 সাইজ: M, L, XL,",
+      "soldOut": false,
+      "visible": true,
+      "featured": false,
+      "badge": "New ",
+      "video": "",
+      "variants": [
+        {
+          "id": "vilrk5b",
+          "name": "কালো",
+          "hex": "#0d0d0d",
+          "imgs": [
+            "images/0t82jemx795r5u.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p7lvnlo",
+      "code": "RF-405",
+      "name": "Stylish Design Winter Hoodie",
+      "cat": "c-boys",
+      "sub": "seixigi",
+      "events": [
+        "ew12pax"
+      ],
+      "price": 650,
+      "old": 1250,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "desc": "প্রোডাক্ট ডিটেইলসঃ\n🧵 ফেব্রিক্স: প্রিমিয়াম ফিলিপস কটন\n⚖️ GSM: ৩২০+ GSM (হেভিওয়েট)\n🎨 ডিজাইন: প্রিমিয়াম DTF প্রিন্ট\n👕 ফিটিং: রেগুলার ফিট\n🧥 নেক টাইপ: হুডেড নেক\n✋ স্লিভ: ফুল স্লিভ\n❄️ কমফোর্ট: সফট, উষ্ণ ও ব্রিদেবল\n✨ কোয়ালিটি: প্রিমিয়াম ফিনিশিং ও মজবুত স্টিচিং\n🌡️ উপযোগী: শীতকাল ও ঠান্ডা আবহাওয়া\n📏 সাইজ: M, L, XL,",
+      "soldOut": false,
+      "visible": true,
+      "featured": false,
+      "badge": "New ",
+      "video": "",
+      "variants": [
+        {
+          "id": "v87skbc",
+          "name": "কালো",
+          "hex": "#0f0d0e",
+          "imgs": [
+            "images/kzh4ebmx795kfb.jpg"
+          ]
+        }
+      ]
+    },
+    {
       "id": "pf74cx9",
       "code": "RF-403",
       "name": "New product",
