@@ -225,6 +225,108 @@
   ],
   "products": [
     {
+      "id": "pa6nj68",
+      "code": "RF-411",
+      "name": "Premium Trendy Denim Shirt",
+      "cat": "c-boys",
+      "sub": "stgrj4f",
+      "events": [
+        "ew12pax"
+      ],
+      "price": 750,
+      "old": 1300,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "desc": "প্রোডাক্ট ডিটেইলসঃ\n🧵ফেব্রিক্সঃ প্রিমিয়াম ডেনিম কাপড়।\n💪 GSM: 220+ — মোটা, মজবুত ও টেকসই ফেব্রিক।\n👌 স্টাইলিশ পকেট ডিজাইন ও আকর্ষণীয় ডেনিম লুক।\n🔘 এই শার্টটিতে রয়েছে প্রিমিয়াম স্নাপ বাটুন।\n😎 স্মার্ট ও ক্যাজুয়াল — দুই ধরনের লুকেই মানানসই।\n✨ উন্নতমানের সুইং ফিনিশিং।\n💯 দীর্ঘদিন ব্যবহারের উপযোগী।\n📏সাইজঃ M, L, XL,XXL",
+      "soldOut": false,
+      "visible": true,
+      "featured": false,
+      "badge": "New ",
+      "video": "",
+      "variants": [
+        {
+          "id": "vta77sz",
+          "name": "কালো",
+          "hex": "#141414",
+          "imgs": [
+            "images/5k3x8omx79ekai.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pbce7ni",
+      "code": "RF-410",
+      "name": "Premium Trendy Denim Shirt",
+      "cat": "c-boys",
+      "sub": "stgrj4f",
+      "events": [
+        "ew12pax"
+      ],
+      "price": 750,
+      "old": 1300,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "desc": "প্রোডাক্ট ডিটেইলসঃ\n🧵ফেব্রিক্সঃ প্রিমিয়াম ডেনিম কাপড়।\n💪 GSM: 220+ — মোটা, মজবুত ও টেকসই ফেব্রিক।\n👌 স্টাইলিশ পকেট ডিজাইন ও আকর্ষণীয় ডেনিম লুক।\n🔘 এই শার্টটিতে রয়েছে প্রিমিয়াম স্নাপ বাটুন।\n😎 স্মার্ট ও ক্যাজুয়াল — দুই ধরনের লুকেই মানানসই।\n✨ উন্নতমানের সুইং ফিনিশিং।\n💯 দীর্ঘদিন ব্যবহারের উপযোগী।\n📏সাইজঃ M, L, XL,XXL",
+      "soldOut": false,
+      "visible": true,
+      "featured": false,
+      "badge": "New ",
+      "video": "",
+      "variants": [
+        {
+          "id": "vf9o73z",
+          "name": "ধূসর",
+          "hex": "#666978",
+          "imgs": [
+            "images/j3ykiumx79egeq.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pqw1nrz",
+      "code": "RF-409",
+      "name": "Premium Trendy Denim Shirt",
+      "cat": "c-boys",
+      "sub": "stgrj4f",
+      "events": [
+        "ew12pax"
+      ],
+      "price": 750,
+      "old": 1300,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "desc": "প্রোডাক্ট ডিটেইলসঃ\n🧵ফেব্রিক্সঃ প্রিমিয়াম ডেনিম কাপড়।\n💪 GSM: 220+ — মোটা, মজবুত ও টেকসই ফেব্রিক।\n👌 স্টাইলিশ পকেট ডিজাইন ও আকর্ষণীয় ডেনিম লুক।\n🔘 এই শার্টটিতে রয়েছে প্রিমিয়াম স্নাপ বাটুন।\n😎 স্মার্ট ও ক্যাজুয়াল — দুই ধরনের লুকেই মানানসই।\n✨ উন্নতমানের সুইং ফিনিশিং।\n💯 দীর্ঘদিন ব্যবহারের উপযোগী।\n📏সাইজঃ M, L, XL,XXL",
+      "soldOut": false,
+      "visible": true,
+      "featured": false,
+      "badge": "New ",
+      "video": "",
+      "variants": [
+        {
+          "id": "vqwvyhn",
+          "name": "কালো",
+          "hex": "#0f0e10",
+          "imgs": [
+            "images/pi2n5dmx79eck2.jpg"
+          ]
+        }
+      ]
+    },
+    {
       "id": "pwpqpvo",
       "code": "RF-407",
       "name": "Stylish Design Winter Hoodie",
